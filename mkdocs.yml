@@ -18,6 +18,7 @@ site_dir: public
 # Theme Configuration
 theme:
   name: material
+  variant: classic
   features:
     - navigation.tabs
     - navigation.top
