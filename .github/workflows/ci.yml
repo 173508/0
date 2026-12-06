@@ -13,18 +13,18 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
         with:
           # Repository name with owner. For example, actions/checkout
           # Default: ${{ github.repository }}
           repository: "${{ secrets.SRC_REPO }}"
           path: "act"
           ssh-key: "${{ secrets.SSH_KEY }}"
-      - uses: actions/setup-python@v4
+      - uses: actions/setup-python@v7
         with:
           python-version: 3.x
-      - uses: actions/cache@v5
+      - uses: actions/cache@v6
         with:
           key: ${{ github.ref }}
           path: .cache
