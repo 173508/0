@@ -28,7 +28,10 @@ jobs:
         with:
           key: ${{ github.ref }}
           path: .cache
-      - run: pip install mkdocs-material
+      - run: pip install mkdocs-material zensical ghp-import
       - run: pip install pillow cairosvg mkdocs-minify-plugin
       - run: pip install mkdocs-no-sitemap-plugin mkdocs-video
-      - run: mkdocs gh-deploy --force
+      #- run: mkdocs gh-deploy --force
+      - run: zensical build --clean
+      - ghp-import --branch gh-pages --force --message "Deployed ${GITHUB_SHA} with Zensical" --no-jekyll --push site
+
