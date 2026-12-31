@@ -1,0 +1,82 @@
+KeepassXC Downloads
+----------------------
+
+KeepassXC Download
+
+https://keepassxc.org/download/
+
+https://flathub.org/en/apps/org.keepassxc.KeePassXC
+
+KeepassXC For Android
+
+https://play.google.com/store/apps/details?id=keepass2android.keepass2android&hl=en&pli=1
+
+KeepassXC For iOS
+
+https://keepassium.com/
+
+Chrome: KeePassXC-Browser
+
+https://chromewebstore.google.com/detail/keepassxc-browser/oboonakemofpalcgghocfoadofidjkkk?pli=1
+
+Firefox: KeePassXC-Browser
+
+https://addons.mozilla.org/en-US/firefox/addon/keepassxc-browser/
+
+----------------------
+KeepassXC Videos
+----------------------
+
+---
+
+Using a password manager // What everybody should know about using KeePassXC
+
+https://www.youtube.com/watch?v=uQUtBooXJ54
+
+---
+
+Complete Guide: KeePassXC | Free, Open-Source, Android Sync | 
+Self-hosted password manager
+
+https://www.youtube.com/watch?v=jL7gfM27EUA
+
+---
+
+Install & Use KeePassXC | Free, Open-Source | Complete Crash Course
+
+https://www.youtube.com/watch?v=TzR2VKGksm8
+
+---
+
+KeePassXC Browser Autofill | Complete Crash Course
+
+https://www.youtube.com/watch?v=njvPoiBq0Jo
+
+---
+
+KeePassXC TOTP (2-Factor Autofill) | Complete Crash Course
+
+https://www.youtube.com/watch?v=VEfkt29moE8
+
+---
+
+KeePass Android + Sync with KeePass PC | Free, Open-Source | Complete Crash Course
+
+https://www.youtube.com/watch?v=DyDEIavz0X4
+
+---
+
+🔐 KeePassXC 🔐 - A Secure and Feature Rich OFFLINE Password Manager
+
+https://www.youtube.com/watch?v=xfwQrXSutuY
+
+---
+
+KeePassXC Advanced Usage // 8 features you might have not heard about
+
+https://www.youtube.com/watch?v=o6Bk0HLPLzo
+
+(How to share the Credentials)
+https://www.youtube.com/watch?v=o6Bk0HLPLzo&t=390s
+
+---
